@@ -1,0 +1,380 @@
+.container {
+  min-height: 100vh;
+  min-width: 100vw;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+  /* Remove any max-width or margin restrictions if present */
+}
+
+.form {
+  background: #18191a;
+  padding: 2.5rem 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.4);
+  width: 100%;
+  max-width: 520px; /* Optional: controls the form's max width */
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.title {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 0.2rem;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #b0b3b8;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+}
+
+.inputGroup label {
+  color: #b0b3b8;
+  font-size: 0.95rem;
+  margin-bottom: 0.1rem;
+}
+
+.input {
+  border: none;
+  background: #242526;
+  color: #fff;
+  outline: none;
+  border-radius: 0.5rem;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  margin-bottom: 0.1rem;
+  transition: background 0.2s;
+}
+
+.input:focus {
+  background: #3a3b3c;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #b0b3b8;
+  font-size: 0.95rem;
+}
+
+.checkboxContainer a {
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.button {
+  background: linear-gradient(90deg, #1877f2 0%, #42a5f5 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.7rem;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #42a5f5 0%, #1877f2 100%);
+}
+
+.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #ff3860;
+  background: #2d1a1a;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.socials {
+  text-align: center;
+  color: #b0b3b8;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.socials div {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.fbBtn, .googleBtn {
+  background: #242526;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s;
+}
+
+.fbBtn span {
+  color: #1877f2;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.googleBtn span {
+  color: #ea4335;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.fbBtn:hover {
+  background: #1877f2;
+  color: #fff;
+}
+
+.googleBtn:hover {
+  background: #ea4335;
+  color: #fff;
+}
+
+.tableContainer {
+  min-height: 100vh;
+  min-width: 100vw;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+}
+
+.visualTableForm {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
+}
+
+.visualTable {
+  width: 95vw;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #18191a;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.4);
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  padding-top: 2rem;
+}
+
+.visualTable tr {
+  border-bottom: 1px solid #313338;
+}
+
+.visualTable td {
+  padding: 1.2rem 1rem;
+}
+
+.labelCell {
+  /* background: #232526; */
+  color: #fff;
+  font-weight: 500;
+  font-size: 20px;
+  min-width: 160px;
+  border-radius: 0.5rem;
+  text-align: end;
+}
+
+.visualTable input,
+.visualTable select {
+  width: 100%;
+  border: none;
+  background: #242526;
+  color: #fff;
+  outline: none;
+  border-radius: 0.5rem;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  margin-bottom: 0.1rem;
+  transition: background 0.2s;
+}
+
+.visualTable input:focus,
+.visualTable select:focus {
+  background: #3a3b3c;
+}
+
+.visualTable tr:last-child td {
+  border-bottom: none;
+}
+
+.visualTable th {
+  background: linear-gradient(90deg, #1877f2 0%, #42a5f5 100%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.visualTableForm .title {
+  color: #1877f2;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.visualTableForm .subtitle {
+  text-align: center;
+  color: #b0b3b8;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.visualTableForm .checkboxContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #b0b3b8;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.visualTableForm .checkboxContainer a {
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.visualTableForm .button {
+  background: linear-gradient(90deg, #1877f2 0%, #42a5f5 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.7rem;
+  padding: 0.9rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+}
+
+.visualTableForm .button:hover {
+  background: linear-gradient(90deg, #42a5f5 0%, #1877f2 100%);
+}
+
+.visualTableForm .disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.visualTableForm .error {
+  color: #ff3860;
+  background: #2d1a1a;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.visualTableForm .socials {
+  text-align: center;
+  color: #b0b3b8;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.visualTableForm .socials div {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.visualTableForm .fbBtn,
+.visualTableForm .googleBtn {
+  background: #242526;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s;
+}
+
+.visualTableForm .fbBtn span {
+  color: #1877f2;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.visualTableForm .googleBtn span {
+  color: #ea4335;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.visualTableForm .fbBtn:hover {
+  background: #1877f2;
+  color: #fff;
+}
+
+.visualTableForm .googleBtn:hover {
+  background: #ea4335;
+  color: #fff;
+}
+
+.visualTableForm .checkboxContainer input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #1877f2;
+  margin: 0;
+  vertical-align: middle;
+}
